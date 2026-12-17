@@ -1,0 +1,93 @@
+﻿
+=== style sweep, prompt='To be, or not to be, that is the question:' temp 0.6 rp 1.3 seed 42 ===
+
+--- iter 25 ---
+ I am in love with you.
+
+"I do want a great deal of your company," she said when he had gone away, "and so much more than I can give."
+
+He went out and came back without her
+
+--- iter 50 ---
+ and I will ask thee.
+
+
+
+
+
+And thou weret a child of thy mother; thou art my
+
+And yet they shall see me?
+
+
+
+
+
+And with all his heart
+
+He
+
+--- iter 100 ---
+
+
+The best of all possible worlds
+
+But the worstΓÇö
+
+And what if itΓÇÖd been a bad
+
+Or even a good one?
+
+What would have come after
+
+If we had made no
+
+--- iter 150 ---
+
+To Be a Widow
+The other day I heard an account of what it was like for my brother-in-law as he walked away from his life and death.
+He had been told by friends in 19
+
+--- iter 200 ---
+
+To me and my father
+And I have no mother!
+How did we get here?
+I see a man
+Who shall come into thy house.
+The Lord hath sent thee;
+My lord, thou hast done well
+
+--- iter 300 ---
+
+To love a man with eyes of fire.
+He would have gone out for his sword
+And heed no more than I, but shall not die
+And when thou art dead and sooth thy death
+Thou hast done
+
+--- iter 400 ---
+
+To this day I am a Jew.
+IΓÇÖll never quit my duty;
+And so will we live on earth!
+But he will come back here with me and his daughterΓÇö
+Who shall make her love for him
+
+--- iter 600 ---
+
+To give him a chance.
+And IΓÇÖll live with myself for it!
+But he will win me back!
+YeΓÇÖer my lordship; yond thou hast thy sword,
+Thou mustst have
+
+--- iter 795 ---
+
+To give a manΓÇÖs life meaningless
+and a woman of great worth
+to his own.
+And so shall I my master!
+But whatΓÇÖs this?
+I know you will never hear me.
+You

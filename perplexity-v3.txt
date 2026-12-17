@@ -1,0 +1,10 @@
+﻿=== v3 held-out perplexity (corrected 2026-12-14) ===
+base F16                 23.2290
+iter 1000 LoRA (1.0)     47.7985   (-105.8% vs base)
+iter 1026 LoRA (1.0)     47.8485   (-106.0%)
+iter 1000 scale 0.9      41.4944
+iter 1000 scale 0.85     38.2914
+iter 1000 scale 0.7      29.0807
+iter 1000 scale 0.5      24.3345
+note: this is a deliberate style shift, not a language-model improvement.
+      lower scales recover PPL but lose most of the Shakespeare voice.

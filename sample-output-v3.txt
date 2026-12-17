@@ -1,0 +1,185 @@
+﻿=== final samples: v3 2026-12-14T06:55:25.7089147-05:00 ===
+adapter: C:\Users\Clubhouse1\Documents\mobilellm-lora\lora-v3\shakespeare-lora-1000.gguf
+settings: temp 0.6, repeat-penalty 1.3, top-k 40, top-p 0.9, seed 42, 96 tokens, ctx default
+
+################ PROMPT ################
+HAMLET:
+The night is cold, and I have seen a ghost.
+################ OUTPUT ################
+
+I was so much in love with her that she
+Was but the very thing for me to be good
+To make my vows go on till death come
+And take away all this life
+That had been meant
+For those sweet loves of mine
+Which were ourses, and then
+We could have made a promise
+Of which we must live in that way
+Till not do so
+But I will look her back
+To see
+
+--- base (no adapter) ---
+
+I will tell you about it when we get home
+Soon-to be published in the New York Review of Books
+A provocative meditation on what lies beneath our everyday lives
+"What makes this book so special are its insights into how fears can manifest themselves even though they seem to us not at all. The author's ability to show us that a feeling, for example, is not always an emotion but might be the result of something
+
+################ PROMPT ################
+To be, or not to be, that is the question:
+################ OUTPUT ################
+
+The KingΓÇÖs a-menard hath been and now
+Has never been.
+But what if my lord
+Becomes more than he?
+And still I am
+A man of his nature
+Too make him so
+As one may do!
+What say you will be
+That thou shouldst not have done
+When, in the end, thy father
+Was all but a-man?
+But what if that are your words
+Are
+
+--- base (no adapter) ---
+ ΓÇ£What if?ΓÇ¥
+The first thing I would like you to do
+is look at your life.
+ΓÇ£Look around and see whoΓÇÖs doing what.ΓÇ¥
+If there are people in front of me
+who have made a difference
+in my life
+you might want
+to learn about them
+and remember
+that they were
+there when
+I needed help
+or someone
+didnΓÇÖt
+take the time to
+say ΓÇÿhello.ΓÇÖ
+ΓÇ£Look
+
+################ PROMPT ################
+O Romeo, Romeo! wherefore art thou Romeo?
+################ OUTPUT ################
+
+And thus it is that I have been in the company of my King.
+I am a soldier; for if you are not contented with me as your friend and fellow-soldier, do so much more to be satisfied than by mine honour or displeasure:
+Be no lesser, O Romeo!
+And yet thou art Romeo!
+O blessed fountain of thy soul.
+I have been the man that hath done thee
+
+--- base (no adapter) ---
+
+
+O Romeo, o Roma.
+
+You're still the same old Romeo; you love me because I am what I always was: a lovely young man who has no more to do with his past than he does with this present life which is all that matters
+
+In my dreams of course
+
+I have seen your face
+
+The lighting on it shines like the sun
+
+And you are now, in fact
+
+
+################ PROMPT ################
+MACBETH:
+Tomorrow, and tomorrow, and tomorrow,
+################ OUTPUT ################
+
+And thatΓÇÖs the way of my life.
+And I said to you
+That this is not
+The time for me;
+I do it now.
+But if there be a word
+Of such as in truth
+Is no other than
+Or at least nothing else
+Except what we call
+A good and true,
+Then let us make our minds
+As thatΓÇÖs the way of my life
+And not come to me
+With any
+
+--- base (no adapter) ---
+ the world is waiting for you.
+The best way to experience this weekendΓÇÖs events at The 30th Annual Kiwanis International Convention & Exposition (KIWANIS) in Indianapolis, Indiana will be on a bus that will take you from one location near downtown to another over the course of three days.
+The newest and largest member organization for young professionals in Central Ohio is hosting two weekend-long events
+
+################ PROMPT ################
+The castle stood silent in the rain.
+################ OUTPUT ################
+
+The day is gone,
+And IΓÇÖll never go to look at thee
+But you will be seen by me
+I swear my word
+That thy beauty shall not fail
+Which no other can see
+Is that which none but thou
+Wouldst have been left
+To bear the rage of your eyes
+For a time,
+And then it should be so
+If I were to lose
+My eye in shame
+But youΓÇÖll
+
+--- base (no adapter) ---
+
+The stone wall of the old castle was covered with leaves, and nowhere to be seen were any traces left by human hands. It had been here for centuries since its construction; it must have fallen into disrepair over time as a result of natural decay.
+I could see where an inn once stood nearby in this area, but I couldnΓÇÖt find anything that would confirm the old castle was still standing there nowadays.
+At this moment, my eyes
+
+################ PROMPT ################
+KING LEAR:
+Blow, winds, and crack your cheeks!
+################ OUTPUT ################
+
+I will not give you the time to come.
+IΓÇÖll leave my place in a hurryΓÇö
+And when I say goodbye
+To this poor land
+That is so much of my own
+As I have been with it all
+My life from day one
+From morning till night, and then
+The sun that was born
+In the very midst
+Of my brotherΓÇÖs house
+I came to see
+And by and by
+A man
+
+--- base (no adapter) ---
+
+The king of the world is dead.
+And I know that the kingdom shall be broken up
+and his name will no more by me hold forth
+the voice in which he speaketh
+HeΓÇÖll not come again to this place
+For it was good
+for a man named Lear
+To hear so many things
+That were said
+About him
+Who came before, and would stand
+And say
+What they did
+But will I see
+The king
+
+=== end 2026-12-14T06:56:25.8654746-05:00 ===

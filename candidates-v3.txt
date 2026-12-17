@@ -1,0 +1,218 @@
+﻿=== v3 candidate checkpoints 2026-12-14T06:45:09.7886001-05:00 ===
+
+######################## CHECKPOINT 800 ########################
+
+--- prompt ---
+To be, or not to be, that is the question:
+--- output ---
+
+I think itΓÇÖs a good thing.
+That does seem pretty bold, and I hope you will write more about your thoughts as they change.
+But, what do we know?
+And, how much of our lives are in fact worthless?
+Why should not this be true for all of us?
+I think itΓÇÖs a good thing that some of us have learned the truth:
+The time is coming when I am going to die
+That
+
+--- prompt ---
+O Romeo, Romeo! wherefore art thou Romeo?
+--- output ---
+
+I will not be a fool.
+Thou wilt find thyself in the city of thy choice;
+But I may be dead before thee.
+My lord is my father.
+For if it were possible for me to die on earth,
+Or live by her mercy!
+If I do so,
+I will not have a word that thou shouldst say:
+Thou wilt find thyself in thy country;
+But the
+
+--- prompt ---
+HAMLET:
+The night is cold, and I have seen a ghost.
+--- output ---
+
+I was the only one to see it
+And I have been all along
+Too tell you that thou art not my friend
+That dothst make thee so
+But when thy mother came home
+She did show me what she had done
+With her fatherΓÇÖs money and love
+And, when we were married
+We went out to the park
+And I am a wife.
+I have seen your face
+And you look as much like my husband
+
+--- prompt ---
+The castle stood silent in the rain.
+--- output ---
+
+The lord is gone,
+And I will not be at his gate
+Toook my hand to carry him
+IΓÇÖll take up your sword
+Will make you a slave
+If we cannot have our peace
+We shall fight and die
+In such desperate times
+Such unrest of power
+Is the sign that he is gone
+And no longer will be
+While I am here
+My life, my soul
+Being in his hands
+
+######################## CHECKPOINT 900 ########################
+
+--- prompt ---
+To be, or not to be, that is the question:
+--- output ---
+
+I do know how you think.
+My lord, if IΓÇÖm so good
+as a man must be
+to live for my age
+and have in me
+the power of this world
+that can make
+me as happy
+in death and woe
+on earth where it hath
+been the most
+of all to see
+a woman who loves
+her better than herself
+or her own self
+than she loved.
+I do know
+
+--- prompt ---
+O Romeo, Romeo! wherefore art thou Romeo?
+--- output ---
+
+I will not say that I am a poet.
+No; and no more than this:
+But on the other hand, it is well to be
+For all these things are true of me.
+And yet how canst thou know them
+If in my heart they have no force
+That art by their power
+To make thee believe that I am
+Another person?
+Then what dost thou say
+Is not the matter at issue,
+But if
+
+--- prompt ---
+HAMLET:
+The night is cold, and I have seen a ghost.
+--- output ---
+
+I was born in the morning;
+And now you see me hanging from my bed!
+But who am I?
+As if by some means
+From your motherΓÇÖs breast
+Is bound to mine heart
+That shall not be given up
+For all that is within and beyond
+My own desires.
+I have been a fool,
+And for this world
+Must never see me in the morning
+Or any man I love
+But will
+
+--- prompt ---
+The castle stood silent in the rain.
+--- output ---
+
+The fairies were not so,
+But if my lord knew what he was doing
+He would never have done it
+When his honour should be lost
+And all that is left
+Is nothing but a name
+To those who know him
+Or could have known
+That's no matter
+Either to the man or woman
+Who loves and knows
+Which comes before
+The day when he dies
+As if on a dead horse
+He
+
+######################## CHECKPOINT 1026 ########################
+
+--- prompt ---
+To be, or not to be, that is the question:
+--- output ---
+
+The Lord hath sent his angels from heaven and has torn up her womb.
+I am a commoner;
+And all are friends of mine
+From my own house I have given you
+To give me your heart
+For in love
+That might keep my life
+It will be more than what is
+Is not to be,
+But it must stay
+My dear friend
+Will never die
+Whose death
+Would break his bones
+
+--- prompt ---
+O Romeo, Romeo! wherefore art thou Romeo?
+--- output ---
+
+And thus it is that I have been in the company of my King.
+I am a soldier; for if you are not and yet may be,
+The king shall come to me;
+He will bring his sword
+To make me your slave
+If this were so!
+Amenon hath struck thee
+And made thy life short
+That thou hast hadt done that I would have
+Hadst sent my word
+Or left the matter of it
+
+--- prompt ---
+HAMLET:
+The night is cold, and I have seen a ghost.
+--- output ---
+
+I shall go to the house of my hostess
+to see whether she has been there or not;
+And if it be,
+Or will she come then?
+If so,
+Then by all means let me know
+That you may say that this is
+The time in which I must live.
+But what shall we do when the night comes
+When to tell her who our hostess
+Is dead and gone!
+Why, why not it be
+
+--- prompt ---
+The castle stood silent in the rain.
+--- output ---
+
+The walls were dark, and no one was there to tell of this.
+And yet it is not untrue; for if all be true then I am nothing.
+But when you see me well enough,
+You will know that my nature is so very weak
+That a poor womanΓÇÖs daughter could do
+What she did with her own hands
+Which the maid cannot speak
+And yet there are many things in this world
+The more wears

@@ -1,0 +1,6 @@
+# Large model files belong in GitHub Releases, not git
+models/*.gguf
+lora/*.gguf
+lora-v2/*.gguf
+lora-v3/*.gguf
+*.tmp

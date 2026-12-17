@@ -1,0 +1,168 @@
+﻿
+=== v3 style sweep, prompt='HAMLET:\nThe night is cold, and I have seen a ghost.' temp 0.6 rp 1.3 seed 42 ===
+
+--- iter 200 ---
+
+I canΓÇÖt sleep; the winds are blowing me by
+and my heart beats with her own blood!
+1902-10-31 5647
+Hamlet, Prince of Denmark
+The first scene is set in old England when Hamlet's father dies.
+He was a good man; but he could not stand his wife and
+his sonΓÇÖs misery to last.
+And so
+
+--- iter 250 ---
+
+I do not know what to say;
+But when she comes it will be too late
+To tell him that he was wrong for her!
+Ay up in the sky
+And make your heart sing
+Without me youΓÇÖll never see
+Your life without my love.
+She is a maid,
+That I have seen
+In one of his rooms;
+Whose eyes are so dull
+I could not read their name
+If they
+
+--- iter 300 ---
+
+I can see him in the window of my room
+on that bedstead where he lies
+and then comes to me
+He will be here for ever;
+And if you are not his mother
+then your name shall never be
+Too long left unspoken
+to give an ear, or a tongue
+That can speak.
+I have heard the sound
+of death from him
+in that bedstead
+and it is still
+the same
+
+--- iter 400 ---
+
+I do not know what it means to be dead, but if itΓÇÖs true that the world will burn in hell then let us go to heaven;
+if we are going there for our lives sake
+let us all say good bye to this life
+and make some other and better one
+to help ourselves out of a bad time
+And I do not know what I shall become.
+I am sure that if you have seen your brother in hell,
+
+--- iter 500 ---
+
+I do not know what it means to me;
+What does your name mean?
+But the day was so long ago
+That no man could say that he had been there
+And come back for his life
+Without having made some sort of promise
+To make him believe and tell
+The story out from a book
+Of which I have read it to you.
+I think your name is John?
+No, but if he was so good
+That
+
+--- iter 600 ---
+
+I know not what to do with my life;
+but if all be true
+and thereΓÇÖs nothing more
+to me in the world
+than that this time
+is mine
+without knowing
+what it will mean
+in the years
+that shall follow
+The night is cold,
+And I have seen a ghost.
+I know not what to do
+with my life;
+But if all be true
+and thereΓÇÖs nothing more
+
+--- iter 700 ---
+
+I was the only one to see it
+And he gave me all my love
+But in this world no man
+Is worthy of mine when we meet
+If you are not ready for that
+You will never be satisfied
+When your heart cannot hold
+Those things which do break our hearts
+Then why, if I were a fool
+To have such unbounded joy?
+Or, what is the meaning
+Of this foul dull sorrow
+That makes
+
+--- iter 800 ---
+
+I was the only one to see it
+And I have been all along
+Too tell you that thou art not my friend
+That dothst make thee so
+But when thy mother came home
+She did show me what she had done
+With her fatherΓÇÖs money and love
+And, when we were married
+We went out to the park
+And I am a wife.
+I have seen your face
+And you look as much like my husband
+
+--- iter 900 ---
+
+I was born in the morning;
+And now you see me hanging from my bed!
+But who am I?
+As if by some means
+From your motherΓÇÖs breast
+Is bound to mine heart
+That shall not be given up
+For all that is within and beyond
+My own desires.
+I have been a fool,
+And for this world
+Must never see me in the morning
+Or any man I love
+But will
+
+--- iter 1000 ---
+
+I was so much in love with her that she
+Was but the very thing for me to be good
+To make my vows go on till death come
+And take away all this life
+That had been meant
+For those sweet loves of mine
+Which were ourses, and then
+We could have made a promise
+Of which we must live in that way
+Till not do so
+But I will look her back
+To see
+
+--- iter 1026 ---
+
+I shall go to the house of my hostess
+to see whether she has been there or not;
+And if it be,
+Or will she come then?
+If so,
+Then by all means let me know
+That you may say that this is
+The time in which I must live.
+But what shall we do when the night comes
+When to tell her who our hostess
+Is dead and gone!
+Why, why not it be

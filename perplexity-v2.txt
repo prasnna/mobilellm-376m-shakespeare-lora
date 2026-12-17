@@ -1,0 +1,3 @@
+﻿=== v2 perplexity 2026-12-13T23:21:23.1478677-05:00 ===
+holdout base PPL = 23.2290 | LoRA PPL = 65.5290
+holdout improvement = -182.1%

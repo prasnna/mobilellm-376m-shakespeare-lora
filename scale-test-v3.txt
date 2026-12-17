@@ -1,0 +1,134 @@
+﻿=== v3 scale test, checkpoint 900 2026-12-14T06:46:18.0664433-05:00 ===
+
+######################## SCALE 0.5 ########################
+
+--- prompt ---
+To be, or not to be, that is the question:
+--- output ---
+
+Too many of us are too busy with our lives for them all.
+We have so much on their minds and in their eyes
+And we canΓÇÖt see a thing
+But I think this song has been very popular lately
+The most recent release was by Jade Eilish
+I haven't heard her yet but she is one of the newest artists
+This woman will be an instant hit
+She may not get that much attention
+but
+
+--- prompt ---
+HAMLET:
+The night is cold, and I have seen a ghost.
+--- output ---
+
+I saw him in the window of my room;
+he was deadly pale as death,
+and so very white he seemed
+to be butchering chickens
+in his cellar to feed himself
+on their blood.
+Then when we went downstairs
+he looked at us with
+his eyes like a man
+who had been killed
+by the pistol that was
+set up in our room,
+and as I passed him
+I
+holdout PPL at scale 0.5 = 24.3345  (79.9s)
+
+######################## SCALE 0.7 ########################
+
+--- prompt ---
+To be, or not to be, that is the question:
+--- output ---
+
+The very thing which makes us human
+is a fact we cannot disregard
+and our own lives depend on it
+to see if
+we are
+things
+or
+not
+Those who do
+are those
+who have
+their heads
+in their hands.
+If you were in the
+position of
+your life,
+you would not
+do anything
+unless
+it was to
+make
+a good impression
+on
+people and
+
+--- prompt ---
+HAMLET:
+The night is cold, and I have seen a ghost.
+--- output ---
+
+I do not know what to say about the dead; but if that be so,
+then let me be silent for ever!
+My mistress will come this evening with her maid.
+Ayon, thou art my friend,
+And in thy goodness,
+As long as I live!
+But when it is time
+To say farewell to theeΓÇö
+Fare well;
+For now that which was not made
+Is gone from me
+holdout PPL at scale 0.7 = 29.0807  (80.5s)
+
+######################## SCALE 1 ########################
+
+--- prompt ---
+To be, or not to be, that is the question:
+--- output ---
+
+I do know how you think.
+My lord, if IΓÇÖm so good
+as a man must be
+to live for my age
+and have in me
+the power of this world
+that can make
+me as happy
+in death and woe
+on earth where it hath
+been the most
+of all to see
+a woman who loves
+her better than herself
+or her own self
+than she loved.
+I do know
+
+--- prompt ---
+HAMLET:
+The night is cold, and I have seen a ghost.
+--- output ---
+
+I was born in the morning;
+And now you see me hanging from my bed!
+But who am I?
+As if by some means
+From your motherΓÇÖs breast
+Is bound to mine heart
+That shall not be given up
+For all that is within and beyond
+My own desires.
+I have been a fool,
+And for this world
+Must never see me in the morning
+Or any man I love
+But will
+holdout PPL at scale 1 = 46.9665  (79.7s)
+
+=== done 2026-12-14T06:50:53.4612265-05:00 ===

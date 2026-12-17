@@ -1,0 +1,47 @@
+﻿=== Q8_0 samples 2026-12-14T06:57:21.5884200-05:00 ===
+
+--- prompt ---
+To be, or not to be, that is the question:
+--- output ---
+
+The man who cannot do nothing shall do it.
+Why? O thou art a fool!
+And we are all in danger
+Of the wickedness of our hearts
+That will break us asunder
+As long as we think
+Our own hands have no power
+To seize, to choke and kill
+The very thing that is most dear
+To the life it lives.
+IΓÇÖll be a fool
+But not in my heart
+
+--- prompt ---
+O Romeo, Romeo! wherefore art thou Romeo?
+--- output ---
+
+And thus it is that I am a fool.
+Now then say the word of me to thee; and if thou dost not do so with my words, speak no more: for thou hast done what was most unlawful in thy life;
+and from thine own selfish will art this woe upon you!
+And now shall I be a fool.
+Why?<s>ay it is that I am the same as thou sayest.
+But then
+
+--- prompt ---
+The castle stood silent in the rain.
+--- output ---
+
+The door of a house was shut,
+And from her bed and on her knees
+She would come to see if she
+Could get any more than they had
+To give her or for that
+Was but one part
+Of all that it offered
+That made her live so well
+In lifeΓÇÖs greatness.
+The door of a house was shut,
+And the window in the street
+Is not to be open at night
+But she

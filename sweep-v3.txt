@@ -1,0 +1,18 @@
+﻿=== v3 holdout checkpoint sweep 2026-12-14T06:23:48.9126497-05:00 ===
+base                     PPL = 23.2290   (80.1s)
+iter 50   PPL = 24.3238   gain=-4.7%   (80.5s)
+iter 100  PPL = 26.9675   gain=-16.1%  (79.7s)
+iter 150  PPL = 26.8324   gain=-15.5%  (79.8s)
+iter 200  PPL = 27.2356   gain=-17.2%  (79.9s)
+iter 250  PPL = 27.9460   gain=-20.3%  (79.9s)
+iter 300  PPL = 29.4807   gain=-26.9%  (79.1s)
+iter 400  PPL = 34.7207   gain=-49.5%  (79.5s)
+iter 500  PPL = 40.4434   gain=-74.1%  (79.4s)
+iter 600  PPL = 43.2985   gain=-86.4%  (79.5s)
+iter 700  PPL = 46.4692   gain=-100%   (80s)
+iter 800  PPL = 46.3221   gain=-99.4%  (79.6s)
+iter 900  PPL = 46.9665   gain=-102.2% (79.4s)
+iter 1000 PPL = 47.7985   gain=-105.8% (79.8s)
+iter 1026 PPL = 47.8485   gain=-106%   (79.3s)
+
+=== sweep finished 2026-12-14T06:44:46.2655009-05:00 ===

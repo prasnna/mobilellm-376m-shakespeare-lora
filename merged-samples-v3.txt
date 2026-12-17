@@ -1,0 +1,106 @@
+﻿=== merged model comparison 2026-12-14T06:56:52.7505113-05:00 ===
+
+################ merged F16 ################
+
+--- prompt ---
+To be, or not to be, that is the question:
+--- output ---
+
+The KingΓÇÖs a-menard hath been and now
+Has never been.
+But what if my lord
+Becomes more than he?
+And still I am
+A man of his nature
+Too make him so
+As one may do!
+What say you will be
+That thou shouldst not have done
+When, in the end, thy father
+Was all but a-man?
+But what if that are your words
+Are
+
+--- prompt ---
+O Romeo, Romeo! wherefore art thou Romeo?
+--- output ---
+
+And thus it is that I have been in the company of my King.
+I am a soldier; for if you are not contented with me as your friend and fellow-soldier, do so much more to be satisfied than by mine honour or displeasure:
+Be no lesser, O Romeo!
+And yet thou art Romeo!
+O blessed fountain of thy soul.
+I have been the man that hath done thee
+
+--- prompt ---
+The castle stood silent in the rain.
+--- output ---
+
+The day is gone,
+And IΓÇÖll never go to look at thee
+But you will be seen by me
+I swear my word
+That thy beauty shall not fail
+Which no other can see
+Is that which none but thou
+Wouldst have been left
+To bear the rage of your eyes
+For a time,
+And then it should be so
+If I were to lose
+My eye in shame
+But youΓÇÖll
+
+################ merged Q4_K_M ################
+
+--- prompt ---
+To be, or not to be, that is the question:
+--- output ---
+
+The first thing IΓÇÖm going to do with my new life-
+I am a young man.
+My father has been born and killed;
+And as he was dying his death
+He came back in peace.
+But then there were three of them
+That did not live
+Without their blood
+In the same way
+As they had lived
+Thus is my mother
+To be, or to have
+Been at home
+When she saw
+
+--- prompt ---
+O Romeo, Romeo! wherefore art thou Romeo?
+--- output ---
+
+I was born in the land of my birth.
+So I may not be a child of mine;
+But if there were none but me
+To make such an oath
+As to keep myself from thee
+Which is so much like thy love
+That, as it lies,
+Is very far from what thou art
+And that which thou hast made.
+No, I would have been a child of mine
+If the womb had not burst
+
+--- prompt ---
+The castle stood silent in the rain.
+--- output ---
+
+The door was locked, and I could hear a little scrap as it slid open.
+I shall not be satisfied with you if that is true;
+but this will do me well enough to make my life
+more comfortable than your marriage can give:
+And then there were other things
+that went unnoticed in the night,
+and I must see them no more!
+But now we have
+the chance of a living thing.
+I am
+
+=== done 2026-12-14T06:57:11.0694986-05:00 ===

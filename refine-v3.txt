@@ -1,0 +1,252 @@
+﻿=== v3 refinement 2026-12-14T06:51:12.4424891-05:00 ===
+
+################ CHECKPOINT 1000 / scale 1.0 ################
+
+--- prompt ---
+To be, or not to be, that is the question:
+--- output ---
+
+The KingΓÇÖs a-menard hath been and now
+Has never been.
+But what if my lord
+Becomes more than he?
+And still I am
+A man of his nature
+Too make him so
+As one may do!
+What say you will be
+That thou shouldst not have done
+When, in the end, thy father
+Was all but a-man?
+But what if that are your words
+Are
+
+--- prompt ---
+O Romeo, Romeo! wherefore art thou Romeo?
+--- output ---
+
+And thus it is that I have been in the company of my King.
+I am a soldier; for if you are not contented with me as your friend and fellow-soldier, do so much more to be satisfied than by mine honour or displeasure:
+Be no lesser, O Romeo!
+And yet thou art Romeo!
+O blessed fountain of thy soul.
+I have been the man that hath done thee
+
+--- prompt ---
+HAMLET:
+The night is cold, and I have seen a ghost.
+--- output ---
+
+I was so much in love with her that she
+Was but the very thing for me to be good
+To make my vows go on till death come
+And take away all this life
+That had been meant
+For those sweet loves of mine
+Which were ourses, and then
+We could have made a promise
+Of which we must live in that way
+Till not do so
+But I will look her back
+To see
+
+--- prompt ---
+The castle stood silent in the rain.
+--- output ---
+
+The day is gone,
+And IΓÇÖll never go to look at thee
+But you will be seen by me
+I swear my word
+That thy beauty shall not fail
+Which no other can see
+Is that which none but thou
+Wouldst have been left
+To bear the rage of your eyes
+For a time,
+And then it should be so
+If I were to lose
+My eye in shame
+But youΓÇÖll
+
+################ CHECKPOINT 1026 / scale 0.85 ################
+
+--- prompt ---
+To be, or not to be, that is the question:
+--- output ---
+
+The man of honour and reputation
+Is in a position of great peril.
+He may well have thought he was
+In one place with his friends;
+But now it seems as if
+That were no more than an illusion
+And for some strange reason
+His love shall be unkind,
+Or rather that the very thing
+Will make him think so to himself.
+I know not what is my own
+Purity or honour may mean
+
+--- prompt ---
+O Romeo, Romeo! wherefore art thou Romeo?
+--- output ---
+
+The Duke of York is the King.
+And in case you still do not know what I mean by it being a manΓÇÖs name that wears no other than this one;
+it will be my pleasure to teach thee how so long as your heart desires,
+and though with great ease thou dost learn thy true love
+will wear the same name for me.
+I cannot see any reason why I should not have it
+whether in a manΓÇÖ
+
+--- prompt ---
+HAMLET:
+The night is cold, and I have seen a ghost.
+--- output ---
+
+I saw him in the house of my master;
+and he comes to me with his face
+in darker than the moon or sunlight
+is not fair enough for you
+to see what we are
+but look at it
+weeping
+so that your heart
+makes no sound
+weeping
+I saw him in a room
+with three windows
+And I can say
+that he is my master
+and so now
+you must give me
+
+--- prompt ---
+The castle stood silent in the rain.
+--- output ---
+
+The time of day was a long one, and
+there were but two hours left to be spent
+on this earthly scene of oursle;
+And we must have done it with
+great care for ourselves
+and all that live hereafter,
+For he is too little known
+to think much about us.
+I do not know what the day
+of my life shall bring
+But I am sure to be happy in this place
+Of which
+holdout PPL at scale 0.85 = 38.2914  (80s)
+
+################ CHECKPOINT 1026 / scale 0.9 ################
+
+--- prompt ---
+To be, or not to be, that is the question:
+--- output ---
+
+The man in charge of this countryΓÇÖs affairs cannot get his name right.
+I know it must feel like a badge upon your neck and on your brow.
+And I am sure you do not want any more than what you have already got;
+for if there were nothing else to be said,
+you would say that the man in charge of this countryΓÇÖs affairs is an idiot
+and his name was not a good one.
+But he
+
+--- prompt ---
+O Romeo, Romeo! wherefore art thou Romeo?
+--- output ---
+
+And that is the way I am.
+I know nothing but God and love;
+But when shall a man be in my kingdom
+For which he hath found me?
+He will find himself on his knees
+To sit by my fatherΓÇÖs throne,
+Which this is true!
+You have not been to Romeo
+And I am here for you.
+Thou hast no right
+But that thou art mine, thy Lord;
+I
+
+--- prompt ---
+HAMLET:
+The night is cold, and I have seen a ghost.
+--- output ---
+
+I was the first to see him;
+And when you were but one hour old
+You shall be the last of us all,
+Or not at all
+But will die in your fatherΓÇÖs arms
+As soon as he has his mother
+To leave her with me
+By some secret and strange device
+That I have made for my sake
+I can never see myself.
+If you were to live
+And be the last of us,
+Or not
+
+--- prompt ---
+The castle stood silent in the rain.
+--- output ---
+
+The time of night was gone,
+And all day to come but not now;
+But noon for awhile came and
+Wasted that which hath been lost
+That is as old as the world
+Which has made it new
+As good or bad
+Is to be forgot
+To lose nothing
+Or have none
+Of what we know
+And in us,
+The time of night was gone
+But not now.
+Our Lord!
+holdout PPL at scale 0.9 = 41.4944  (79.9s)
+
+################ CHECKPOINT 1026 / scale 1.0 / temp 0.5 / rp 1.4 ################
+
+--- prompt ---
+To be, or not to be, that is the question:
+--- output ---
+
+The man who canΓÇÖt see his own face must become a woman.
+And if he cannot hear what lies in front of him
+then how shall he tell himself?
+But I am sure my heart will never lie
+too any falsehood
+neither on earth nor after!
+I know you are not
+a man, but that is the question:
+ThereΓÇÖs no other way to live
+than by your own strength
+or in a world
+
+--- prompt ---
+HAMLET:
+The night is cold, and I have seen a ghost.
+--- output ---
+
+I do not know what it means to be so much more than human
+than the rest of my kind, but if you are not afraid
+of me then give your hand in peace;
+and as for myself
+if this were true
+you would never need another word
+from these two:
+You cannot tell
+what is a ghost
+or what it means to be
+more than human.
+And yet I do know
+I have seen the
+g
+
+=== done 2026-12-14T06:55:14.3384126-05:00 ===
