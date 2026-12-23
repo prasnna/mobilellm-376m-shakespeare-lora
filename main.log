@@ -1,5 +1,5 @@
 [1797222271] Log start
-[1797222271] Cmd: C:\Users\Clubhouse1\Documents\mobilellm-lora\llama-b2800\main.exe -m .\models\MobileLLM-376M-F16.gguf --lora .\lora-v2\shakespeare-lora-795.gguf -p "O Romeo, Romeo! wherefore art thou Romeo?" -n 64 -t 6 --temp 0.6 --repeat-penalty 1.3 --seed 42 --no-display-prompt
+[1797222271] Cmd: <repo-root>\llama-b2800\main.exe -m .\models\MobileLLM-376M-F16.gguf --lora .\lora-v2\shakespeare-lora-795.gguf -p "O Romeo, Romeo! wherefore art thou Romeo?" -n 64 -t 6 --temp 0.6 --repeat-penalty 1.3 --seed 42 --no-display-prompt
 [1797222271] main: build = 2800 (3af34c1d)
 [1797222271] main: built with MSVC 19.38.33135.0 for x64
 [1797222271] main: seed  = 42

@@ -1,7 +1,7 @@
-﻿=== base model ===
+=== base model ===
 prompt: From fairest creatures we desire increase, / That thereby beauty's rose
 main.exe : Log start
-At C:\Users\Clubhouse1\Documents\mobilellm-lora\verify.ps1:16 char:1
+At <repo-root>\verify.ps1:16 char:1
 + & $main -m $model -p $prompt -n 64 -t 6 --temp 0.7 -s 42 2>&1 |
 + ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
     + CategoryInfo          : NotSpecified: (Log start:String) [], RemoteException
@@ -11,7 +11,7 @@ main: build = 2800 (3af34c1d)
 main: built with MSVC 19.38.33135.0 for x64
 main: seed  = 42
 llama_model_loader: loaded meta data with 20 key-value pairs and 291 tensors from 
-C:\Users\Clubhouse1\Documents\mobilellm-lora\models\MobileLLM-376M-Q4_K_M.gguf (version GGUF V3 (latest))
+<repo-root>\models\MobileLLM-376M-Q4_K_M.gguf (version GGUF V3 (latest))
 llama_model_loader: Dumping metadata keys/values. Note: KV overrides do not apply in this output.
 llama_model_loader: - kv   0:                       general.architecture str              = llama
 llama_model_loader: - kv   1:                               general.name str              = MobileLLM-350M
@@ -134,7 +134,7 @@ That by the
 
 === with Shakespeare LoRA ===
 main.exe : Log start
-At C:\Users\Clubhouse1\Documents\mobilellm-lora\verify.ps1:20 char:1
+At <repo-root>\verify.ps1:20 char:1
 + & $main -m $model --lora $lora -p $prompt -n 64 -t 6 --temp 0.7 -s 42 ...
 + ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
     + CategoryInfo          : NotSpecified: (Log start:String) [], RemoteException
@@ -144,7 +144,7 @@ main: build = 2800 (3af34c1d)
 main: built with MSVC 19.38.33135.0 for x64
 main: seed  = 42
 llama_model_loader: loaded meta data with 20 key-value pairs and 291 tensors from 
-C:\Users\Clubhouse1\Documents\mobilellm-lora\models\MobileLLM-376M-Q4_K_M.gguf (version GGUF V3 (latest))
+<repo-root>\models\MobileLLM-376M-Q4_K_M.gguf (version GGUF V3 (latest))
 llama_model_loader: Dumping metadata keys/values. Note: KV overrides do not apply in this output.
 llama_model_loader: - kv   0:                       general.architecture str              = llama
 llama_model_loader: - kv   1:                               general.name str              = MobileLLM-350M
@@ -236,7 +236,7 @@ llama_new_context_with_model:        CPU compute buffer size =    64.38 MiB
 llama_new_context_with_model: graph nodes  = 1030
 llama_new_context_with_model: graph splits = 1
 llama_apply_lora_from_file_internal: applying lora adapter from 
-'C:\Users\Clubhouse1\Documents\mobilellm-lora\lora\shakespeare-lora-LATEST.gguf' - please wait ...
+'<repo-root>\lora\shakespeare-lora-LATEST.gguf' - please wait ...
 llama_apply_lora_from_file_internal: r = 8, alpha = 8, scaling = 1.00
 llama_apply_lora_from_file_internal: warning: using a lora adapter with a quantized model may result in poor quality, 
 use a f16 or f32 base model with --lora-base

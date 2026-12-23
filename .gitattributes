@@ -1,0 +1,5 @@
+# Binary assets — never diff or text-normalize these
+*.exe binary
+*.dll binary
+*.zip binary
+*.gguf binary

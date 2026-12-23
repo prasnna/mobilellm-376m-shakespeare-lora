@@ -33,12 +33,12 @@ Updated: 2026-12-13 ~17:50 local
 
 ## Verification
 ```powershell
-cd C:\Users\Clubhouse1\Documents\mobilellm-lora
+cd <repo-root>
 .\llama-b2800\main.exe -m .\models\MobileLLM-376M-Q4_K_M.gguf -p "ROMEO:" -n 48 -t 6 --temp 0.7
 .\llama-b2800\main.exe -m .\models\MobileLLM-376M-Q4_K_M.gguf --lora .\lora\shakespeare-lora-LATEST.gguf -p "ROMEO:" -n 48 -t 6 --temp 0.7
 ```
 Compare the two outputs: the LoRA should produce more Shakespeare-like verse.
 
 ## Fallback
-`C:\Users\Clubhouse1\Documents\qwen-ft\` contains a ready Kaggle T4 notebook for
+`<local qwen-ft folder>\` contains a ready Kaggle T4 notebook for
 Qwen2.5-0.5B Unsloth LoRA if local CPU training proves impractical.

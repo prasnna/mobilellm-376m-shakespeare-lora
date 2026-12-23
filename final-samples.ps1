@@ -5,7 +5,7 @@ param(
 )
 
 $ErrorActionPreference = 'Continue'
-$root = 'C:\Users\Clubhouse1\Documents\mobilellm-lora'
+$root = $PSScriptRoot
 $main = Join-Path $root 'llama-b2800\main.exe'
 $model = Join-Path $root 'models\MobileLLM-376M-F16.gguf'
 $out = Join-Path $root "final-samples-$Tag.txt"
