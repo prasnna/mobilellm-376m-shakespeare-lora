@@ -1,5 +1,5 @@
 $ErrorActionPreference = 'Continue'
-$root = '$PSScriptRoot'
+$root = $PSScriptRoot
 $main = Join-Path $root 'llama-b2800\main.exe'
 $per  = Join-Path $root 'llama-b2800\perplexity.exe'
 $model = Join-Path $root 'models\MobileLLM-376M-F16.gguf'

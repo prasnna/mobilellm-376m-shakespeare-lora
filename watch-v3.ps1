@@ -1,4 +1,4 @@
-$root = '$PSScriptRoot'
+$root = $PSScriptRoot
 $done = Join-Path $root 'TRAINING_DONE-v3.txt'
 $log  = Join-Path $root 'training-v3.log'
 $start = Get-Date
@@ -18,7 +18,7 @@ while (((Get-Date) - $start).TotalHours -lt 10) {
 Get-Process finetune -ErrorAction SilentlyContinue | Select-Object Id, CPU
 ''
 '=== log tail ==='
-Get-Content $log -Encoding Unicode -Tail 15
+Get-Content $log -Encoding UTF8 -Tail 15
 ''
 '=== artifacts ==='
 Get-ChildItem (Join-Path $root 'lora-v3') -ErrorAction SilentlyContinue | Sort-Object LastWriteTime | Select-Object -Last 6 Name, Length, LastWriteTime

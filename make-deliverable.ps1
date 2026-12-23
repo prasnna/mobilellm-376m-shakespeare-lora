@@ -5,7 +5,7 @@ param(
 )
 
 $ErrorActionPreference = 'Continue'
-$root = '$PSScriptRoot'
+$root = $PSScriptRoot
 $bin  = Join-Path $root 'llama-b2800'
 $base = Join-Path $root 'models\MobileLLM-376M-F16.gguf'
 $merged = Join-Path $root "models\MobileLLM-376M-Shakespeare-$Tag-F16.gguf"

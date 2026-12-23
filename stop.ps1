@@ -1,4 +1,4 @@
-$root = '$PSScriptRoot'
+$root = $PSScriptRoot
 $flag = Join-Path $root 'STOP_TRAINING.txt'
 Set-Content -Path $flag -Value "stop requested $(Get-Date -Format o)"
 

@@ -1,4 +1,4 @@
-$root = '$PSScriptRoot'
+$root = $PSScriptRoot
 $main = Join-Path $root 'llama-b2800\main.exe'
 $model = Join-Path $root 'models\MobileLLM-376M-Q4_K_M.gguf'
 $lora = Join-Path $root 'lora\shakespeare-lora-LATEST.gguf'

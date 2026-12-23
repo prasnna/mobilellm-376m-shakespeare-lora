@@ -1,6 +1,8 @@
 $ErrorActionPreference = 'Continue'
 
-$root = '$PSScriptRoot'
+$PSDefaultParameterValues['Out-File:Encoding'] = 'utf8'
+
+$root = $PSScriptRoot
 $bin  = Join-Path $root 'llama-b2800\finetune.exe'
 $main = Join-Path $root 'llama-b2800\main.exe'
 $per  = Join-Path $root 'llama-b2800\perplexity.exe'
@@ -30,7 +32,7 @@ public static class PowerKeepAwakeV2 {
 
 try {
     if (Test-Path $done) {
-        "===== $(Get-Date -Format o) already complete, nothing to do =====" | Out-File -FilePath $log -Append -Encoding Unicode
+        "===== $(Get-Date -Format o) already complete, nothing to do =====" | Out-File -FilePath $log -Append -Encoding UTF8
         exit 0
     }
 
@@ -71,14 +73,14 @@ try {
 
         if (Test-Path $latestChk) {
             $trainArgs += @('--checkpoint-in', $latestChk)
-            "`r`n===== v2 attempt $attempt started $(Get-Date -Format o) (resume) =====" | Out-File -FilePath $log -Append -Encoding Unicode
+            "`r`n===== v2 attempt $attempt started $(Get-Date -Format o) (resume) =====" | Out-File -FilePath $log -Append -Encoding UTF8
         } else {
-            "`r`n===== v2 attempt $attempt started $(Get-Date -Format o) (fresh) =====" | Out-File -FilePath $log -Append -Encoding Unicode
+            "`r`n===== v2 attempt $attempt started $(Get-Date -Format o) (fresh) =====" | Out-File -FilePath $log -Append -Encoding UTF8
         }
 
         & $bin @trainArgs *>> $log
         $code = $LASTEXITCODE
-        "===== v2 attempt $attempt exited with $code at $(Get-Date -Format o) =====" | Out-File -FilePath $log -Append -Encoding Unicode
+        "===== v2 attempt $attempt exited with $code at $(Get-Date -Format o) =====" | Out-File -FilePath $log -Append -Encoding UTF8
 
         if ($code -eq 0) {
             Set-Content -Path $done -Value "training completed $(Get-Date -Format o)"

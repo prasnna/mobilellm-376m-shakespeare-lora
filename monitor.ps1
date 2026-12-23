@@ -1,4 +1,4 @@
-$root = '$PSScriptRoot'
+$root = $PSScriptRoot
 $log  = Join-Path $root 'training.log'
 $lora = Join-Path $root 'lora'
 
