@@ -1,4 +1,4 @@
-$root = 'C:\Users\Clubhouse1\Documents\mobilellm-lora'
+$root = '$PSScriptRoot'
 $log  = Join-Path $root 'training-v3.log'
 Start-Sleep -Seconds 1200
 

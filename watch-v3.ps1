@@ -1,4 +1,4 @@
-$root = 'C:\Users\Clubhouse1\Documents\mobilellm-lora'
+$root = '$PSScriptRoot'
 $done = Join-Path $root 'TRAINING_DONE-v3.txt'
 $log  = Join-Path $root 'training-v3.log'
 $start = Get-Date

@@ -178,7 +178,7 @@ A larger base model, not more epochs on this one. A Qwen2.5-0.5B/1.5B LoRA
 ## Reproduction
 
 ```powershell
-cd C:\Users\Clubhouse1\Documents\mobilellm-lora
+cd <repo-root>
 # full training (≈6.5 h on this machine)
 powershell -ExecutionPolicy Bypass -File .\run-ft3.ps1
 # sample

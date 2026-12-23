@@ -1,6 +1,6 @@
 $ErrorActionPreference = 'Continue'
 
-$root = 'C:\Users\Clubhouse1\Documents\mobilellm-lora'
+$root = '$PSScriptRoot'
 $bin  = Join-Path $root 'llama-b2800\finetune.exe'
 $main = Join-Path $root 'llama-b2800\main.exe'
 $dir  = Join-Path $root 'data'

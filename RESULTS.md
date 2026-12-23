@@ -79,7 +79,7 @@ The adapter changes the distribution but produces no Elizabethan English — and
 ## Reproduce
 
 ```powershell
-cd C:\Users\Clubhouse1\Documents\mobilellm-lora
+cd <repo-root>
 # sample
 .\llama-b2800\main.exe -m .\models\MobileLLM-376M-Q4_K_M.gguf --lora .\lora\shakespeare-lora-LATEST.gguf -p "ROMEO:" -n 64 -t 6 --temp 0.7 --seed 42
 # perplexity

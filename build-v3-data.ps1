@@ -1,5 +1,5 @@
 $ErrorActionPreference = 'Stop'
-$root = 'C:\Users\Clubhouse1\Documents\mobilellm-lora'
+$root = '$PSScriptRoot'
 $src  = Join-Path $root 'data\pg100.txt'
 $out  = Join-Path $root 'data\train-v3.txt'
 

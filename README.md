@@ -176,10 +176,10 @@ this 376M model.
 | `lora-v3/README.md` | Where the adapter goes; omitted checkpoints info |
 | `*.log`, `*.txt` | Raw training logs, sweeps, sample outputs and verification evidence |
 
-The historical scripts and logs contain the original authoring path
-(`C:\Users\Clubhouse1\Documents\mobilellm-lora\...`). `run-shakespeare.ps1` is
-path-relative and works from any checkout folder. To rerun training, point the
-training scripts at your own base model path.
+Every `.ps1` script derives its paths from `$PSScriptRoot`, so they work from
+any checkout folder; historical logs show the original absolute paths as
+`<repo-root>\...`. To rerun training, point the training scripts at your own
+base model path.
 
 ## Training summary
 

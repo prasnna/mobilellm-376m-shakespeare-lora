@@ -46,7 +46,7 @@ restarted and the user logs back in.
 ## Check progress
 
 ```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Clubhouse1\Documents\mobilellm-lora\monitor.ps1"
+powershell -NoProfile -ExecutionPolicy Bypass -File "<repo-root>\monitor.ps1"
 ```
 
 A new `lora/shakespeare-chk-*.gguf` file appears every 20 optimizer steps.
@@ -55,7 +55,7 @@ A new `lora/shakespeare-chk-*.gguf` file appears every 20 optimizer steps.
 ## Verify the adapter
 
 ```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Clubhouse1\Documents\mobilellm-lora\verify.ps1"
+powershell -NoProfile -ExecutionPolicy Bypass -File "<repo-root>\verify.ps1"
 ```
 
 This writes `verify-output.txt` with the same prompt/seed, with and without the
@@ -65,11 +65,11 @@ adapter.
 
 ```powershell
 # stop the current run and remove the logon auto-start
-powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Users\Clubhouse1\Documents\mobilellm-lora\stop.ps1"
+powershell -NoProfile -ExecutionPolicy Bypass -File "<repo-root>\stop.ps1"
 
 # resume later (delete the stop flag first)
-Remove-Item "C:\Users\Clubhouse1\Documents\mobilellm-lora\STOP_TRAINING.txt"
-& "C:\Users\Clubhouse1\Documents\mobilellm-lora\start-ft.cmd"
+Remove-Item "<repo-root>\STOP_TRAINING.txt"
+& "<repo-root>\start-ft.cmd"
 ```
 
 ## Background persistence
@@ -120,7 +120,7 @@ mobilellm-lora/
 
 ## Cloud fallback
 
-`C:\Users\Clubhouse1\Documents\qwen-ft\Qwen2.5-0.5B-Unsloth-LoRA.ipynb` is a
+`<local qwen-ft folder>\Qwen2.5-0.5B-Unsloth-LoRA.ipynb` is a
 free-Kaggle/Colab notebook for a larger 0.5B model. Kaggle's **Save & Run All**
 keeps running after this machine is closed. Use it if you want a stronger
 adapter or a GPU-backed run.

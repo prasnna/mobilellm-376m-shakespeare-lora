@@ -1,7 +1,7 @@
-﻿=== verification 2026-12-13T18:04:55.4762595-05:00 ===
+=== verification 2026-12-13T18:04:55.4762595-05:00 ===
 --- base model, prompt: ROMEO: ---
 main.exe : Log start
-At C:\Users\Clubhouse1\Documents\mobilellm-lora\run-ft.ps1:87 char:9
+At <repo-root>\run-ft.ps1:87 char:9
 +         & $main -m $model -p 'ROMEO:' -n 48 -t 6 --temp 0.7 2>&1 | Ou ...
 +         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
     + CategoryInfo          : NotSpecified: (Log start:String) [], RemoteException
@@ -11,7 +11,7 @@ main: build = 2800 (3af34c1d)
 main: built with MSVC 19.38.33135.0 for x64
 main: seed  = 1797203095
 llama_model_loader: loaded meta data with 20 key-value pairs and 291 tensors from 
-C:\Users\Clubhouse1\Documents\mobilellm-lora\models\MobileLLM-376M-Q4_K_M.gguf (version GGUF V3 (latest))
+<repo-root>\models\MobileLLM-376M-Q4_K_M.gguf (version GGUF V3 (latest))
 llama_model_loader: Dumping metadata keys/values. Note: KV overrides do not apply in this output.
 llama_model_loader: - kv   0:                       general.architecture str              = llama
 llama_model_loader: - kv   1:                               general.name str              = MobileLLM-350M
@@ -132,7 +132,7 @@ Log end
 C'est un jeu vid├⌐o sorti en
 --- with shakespeare LoRA, prompt: ROMEO: ---
 main.exe : Log start
-At C:\Users\Clubhouse1\Documents\mobilellm-lora\run-ft.ps1:89 char:9
+At <repo-root>\run-ft.ps1:89 char:9
 +         & $main -m $model --lora $latestLora -p 'ROMEO:' -n 48 -t 6 - ...
 +         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
     + CategoryInfo          : NotSpecified: (Log start:String) [], RemoteException
@@ -142,7 +142,7 @@ main: build = 2800 (3af34c1d)
 main: built with MSVC 19.38.33135.0 for x64
 main: seed  = 1797203096
 llama_model_loader: loaded meta data with 20 key-value pairs and 291 tensors from 
-C:\Users\Clubhouse1\Documents\mobilellm-lora\models\MobileLLM-376M-Q4_K_M.gguf (version GGUF V3 (latest))
+<repo-root>\models\MobileLLM-376M-Q4_K_M.gguf (version GGUF V3 (latest))
 llama_model_loader: Dumping metadata keys/values. Note: KV overrides do not apply in this output.
 llama_model_loader: - kv   0:                       general.architecture str              = llama
 llama_model_loader: - kv   1:                               general.name str              = MobileLLM-350M
@@ -234,7 +234,7 @@ llama_new_context_with_model:        CPU compute buffer size =    64.38 MiB
 llama_new_context_with_model: graph nodes  = 1030
 llama_new_context_with_model: graph splits = 1
 llama_apply_lora_from_file_internal: applying lora adapter from 
-'C:\Users\Clubhouse1\Documents\mobilellm-lora\lora\shakespeare-lora-LATEST.gguf' - please wait ...
+'<repo-root>\lora\shakespeare-lora-LATEST.gguf' - please wait ...
 llama_apply_lora_from_file_internal: r = 8, alpha = 8, scaling = 1.00
 llama_apply_lora_from_file_internal: warning: using a lora adapter with a quantized model may result in poor quality, 
 use a f16 or f32 base model with --lora-base
